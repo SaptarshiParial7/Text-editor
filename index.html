@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Text Editor</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<!-- Toolbar -->
+<div class="toolbar">
+<button onclick="format('bold')"><b>B</b></button>
+<button onclick="format('italic')"><i>I</i></button>
+<button onclick="format('underline')"><u>U</u></button>
+<button onclick="format('strikeThrough')"><s>S</s></button>
+
+
+<select onchange="format('fontName', this.value)">
+<option value="Arial">Arial</option>
+<option value="Times New Roman">Times New Roman</option>
+<option value="Calibri">Calibri</option>
+<option value="Verdana">Verdana</option>
+</select>
+
+
+<select onchange="format('fontSize', this.value)">
+<option value="1">Small</option>
+<option value="3" selected>Normal</option>
+<option value="5">Large</option>
+<option value="7">Extra Large</option>
+</select>
+
+
+<input type="color" onchange="format('foreColor', this.value)">
+
+
+<button onclick="format('justifyLeft')">Left</button>
+<button onclick="format('justifyCenter')">Center</button>
+<button onclick="format('justifyRight')">Right</button>
+<button onclick="format('justifyFull')">Justify</button>
+
+
+<button onclick="format('insertUnorderedList')">• List</button>
+<button onclick="format('insertOrderedList')">1. List</button>
+
+
+<button onclick="clearEditor()">Clear</button>
+<button onclick="downloadDoc()">Download</button>
+</div>
+
+
+<!-- Editor -->
+<div class="editor-container">
+<div id="editor" class="editor" contenteditable="true">
+Start typing here...
+</div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>

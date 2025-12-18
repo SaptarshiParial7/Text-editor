@@ -1,0 +1,56 @@
+* {
+box-sizing: border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+
+body {
+margin: 0;
+background: #f1f3f6;
+}
+
+
+.toolbar {
+display: flex;
+flex-wrap: wrap;
+gap: 6px;
+padding: 10px;
+background: #ffffff;
+border-bottom: 1px solid #ccc;
+position: sticky;
+top: 0;
+}
+
+
+.toolbar button,
+.toolbar select,
+.toolbar input[type="color"] {
+padding: 6px 10px;
+border: 1px solid #ccc;
+background: #fff;
+cursor: pointer;
+border-radius: 4px;
+}
+
+
+.toolbar button:hover {
+background: #eaeaea;
+}
+
+
+.editor-container {
+display: flex;
+justify-content: center;
+padding: 20px;
+}
+
+
+.editor {
+width: 210mm;
+min-height: 297mm;
+padding: 20mm;
+background: #ffffff;
+border: 1px solid #ccc;
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+outline: none;
+}
